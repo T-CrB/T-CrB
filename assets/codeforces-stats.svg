@@ -24,24 +24,24 @@
   <text x="590" y="155" class="label">Points</text>
   <text x="665" y="155" class="label">Time (UTC+8)</text>
   <text x="30" y="170" class="muted">01</text>
-  <a href="https://codeforces.com/contest/2293/problem/E"><text x="75" y="170" class="value">2293E · Subsegment Inversion</text></a>
-  <text x="590" y="170" class="points">—</text>
-  <text x="665" y="170" class="muted">2026-12-15 11:57</text>
+  <a href="https://codeforces.com/contest/2297/problem/C"><text x="75" y="170" class="value">2297C · MEX and XOR</text></a>
+  <text x="590" y="170" class="points">1250</text>
+  <text x="665" y="170" class="muted">2026-12-22 14:31</text>
   <text x="30" y="200" class="muted">02</text>
-  <a href="https://codeforces.com/contest/2293/problem/D"><text x="75" y="200" class="value">2293D · Weight of All Permutations</text></a>
-  <text x="590" y="200" class="points">—</text>
-  <text x="665" y="200" class="muted">2026-12-14 23:32</text>
+  <a href="https://codeforces.com/contest/2297/problem/B"><text x="75" y="200" class="value">2297B · Cut by GCD</text></a>
+  <text x="590" y="200" class="points">1000</text>
+  <text x="665" y="200" class="muted">2026-12-22 14:08</text>
   <text x="30" y="230" class="muted">03</text>
-  <a href="https://codeforces.com/contest/2293/problem/C"><text x="75" y="230" class="value">2293C · Suitable Pairs</text></a>
-  <text x="590" y="230" class="points">—</text>
-  <text x="665" y="230" class="muted">2026-12-14 23:06</text>
+  <a href="https://codeforces.com/contest/2297/problem/A"><text x="75" y="230" class="value">2297A · Insert a Number</text></a>
+  <text x="590" y="230" class="points">500</text>
+  <text x="665" y="230" class="muted">2026-12-22 13:47</text>
   <text x="30" y="260" class="muted">04</text>
-  <a href="https://codeforces.com/contest/2293/problem/B"><text x="75" y="260" class="value">2293B · Divisibility and XOR</text></a>
+  <a href="https://codeforces.com/contest/2293/problem/E"><text x="75" y="260" class="value">2293E · Subsegment Inversion</text></a>
   <text x="590" y="260" class="points">—</text>
-  <text x="665" y="260" class="muted">2026-12-14 22:47</text>
+  <text x="665" y="260" class="muted">2026-12-15 11:57</text>
   <text x="30" y="290" class="muted">05</text>
-  <a href="https://codeforces.com/contest/2293/problem/A"><text x="75" y="290" class="value">2293A · Sticky Key</text></a>
+  <a href="https://codeforces.com/contest/2293/problem/D"><text x="75" y="290" class="value">2293D · Weight of All Permutations</text></a>
   <text x="590" y="290" class="points">—</text>
-  <text x="665" y="290" class="muted">2026-12-14 22:43</text>
-  <text x="30" y="340" class="muted">Last refreshed: 2026-12-22 11:49 UTC+8</text>
+  <text x="665" y="290" class="muted">2026-12-14 23:32</text>
+  <text x="30" y="340" class="muted">Last refreshed: 2026-12-22 19:14 UTC+8</text>
 </svg>
