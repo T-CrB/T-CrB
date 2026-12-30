@@ -24,24 +24,24 @@
   <text x="590" y="155" class="label">Points</text>
   <text x="665" y="155" class="label">Time (UTC+8)</text>
   <text x="30" y="170" class="muted">01</text>
-  <a href="https://codeforces.com/contest/2305/problem/G1"><text x="75" y="170" class="value">2305G1 · Leaf Fall and a Bird (Easy Version)</text></a>
-  <text x="590" y="170" class="points">—</text>
-  <text x="665" y="170" class="muted">2026-12-25 00:34</text>
+  <a href="https://codeforces.com/contest/2301/problem/E"><text x="75" y="170" class="value">2301E · Mooclear War</text></a>
+  <text x="590" y="170" class="points">2000</text>
+  <text x="665" y="170" class="muted">2026-12-30 10:37</text>
   <text x="30" y="200" class="muted">02</text>
-  <a href="https://codeforces.com/contest/2305/problem/G2"><text x="75" y="200" class="value">2305G2 · Leaf Fall and a Bird (Hard Version)</text></a>
-  <text x="590" y="200" class="points">—</text>
-  <text x="665" y="200" class="muted">2026-12-25 00:31</text>
+  <a href="https://codeforces.com/contest/2301/problem/D"><text x="75" y="200" class="value">2301D · Blackboards</text></a>
+  <text x="590" y="200" class="points">1750</text>
+  <text x="665" y="200" class="muted">2026-12-30 10:37</text>
   <text x="30" y="230" class="muted">03</text>
-  <a href="https://codeforces.com/contest/2305/problem/F"><text x="75" y="230" class="value">2305F · Tour Guides</text></a>
-  <text x="590" y="230" class="points">—</text>
-  <text x="665" y="230" class="muted">2026-12-24 23:59</text>
+  <a href="https://codeforces.com/contest/2301/problem/C"><text x="75" y="230" class="value">2301C · Learning Bitwise Operations</text></a>
+  <text x="590" y="230" class="points">1250</text>
+  <text x="665" y="230" class="muted">2026-12-30 10:37</text>
   <text x="30" y="260" class="muted">04</text>
-  <a href="https://codeforces.com/contest/2305/problem/E"><text x="75" y="260" class="value">2305E · No Trace</text></a>
-  <text x="590" y="260" class="points">—</text>
-  <text x="665" y="260" class="muted">2026-12-24 23:36</text>
+  <a href="https://codeforces.com/contest/2301/problem/B"><text x="75" y="260" class="value">2301B · Eating Contest</text></a>
+  <text x="590" y="260" class="points">750</text>
+  <text x="665" y="260" class="muted">2026-12-30 10:37</text>
   <text x="30" y="290" class="muted">05</text>
-  <a href="https://codeforces.com/contest/2305/problem/D"><text x="75" y="290" class="value">2305D · Separate Lily Pads</text></a>
-  <text x="590" y="290" class="points">—</text>
-  <text x="665" y="290" class="muted">2026-12-24 23:23</text>
-  <text x="30" y="340" class="muted">Last refreshed: 2026-12-30 09:29 UTC+8</text>
+  <a href="https://codeforces.com/contest/2301/problem/A"><text x="75" y="290" class="value">2301A · Deletion Game</text></a>
+  <text x="590" y="290" class="points">500</text>
+  <text x="665" y="290" class="muted">2026-12-30 10:36</text>
+  <text x="30" y="340" class="muted">Last refreshed: 2026-12-30 16:31 UTC+8</text>
 </svg>
